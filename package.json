@@ -1,0 +1,17 @@
+{
+  "name": "openreviewcollector",
+  "version": "1.0.0",
+  "description": "OpenReviewCollector: Review request DM sequence: ask, gentle remind, thank-you. In simple words: enter customer and service; get messages that actually collect reviews. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "review request message",
+    "google review dm",
+    "testimonial collector"
+  ]
+}

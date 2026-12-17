@@ -1,0 +1,12 @@
+{
+  "name": "OpenReviewCollector",
+  "slug": "openreviewcollector",
+  "tagline": "Review request DM sequence: ask, gentle remind, thank-you.",
+  "creator": "Sajidur",
+  "website": "https://alltoolfree.site",
+  "ebook": "https://growinsta.alltoolfree.site",
+  "related_page": "https://growinsta.alltoolfree.site",
+  "primary": "#0d9488",
+  "accent": "#ccfbf1",
+  "initials": "OR"
+}
